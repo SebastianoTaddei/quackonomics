@@ -1,0 +1,24 @@
+Error {
+    align: center middle;
+}
+
+Error #dialog {
+    grid-size: 1;
+    grid-gutter: 1 2;
+    grid-rows: 1fr 3;
+    padding: 0 1;
+    width: 60;
+    height: 11;
+    border: thick $background 80%;
+    background: $surface;
+}
+
+Error #message {
+    height: 1fr;
+    width: 1fr;
+    content-align: center middle;
+}
+
+Error #dialog > Button {
+    width: 100%;
+}

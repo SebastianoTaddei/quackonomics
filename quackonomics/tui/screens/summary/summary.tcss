@@ -1,0 +1,24 @@
+Summary {
+    align: center middle;
+}
+
+Summary #dialog {
+    grid-size: 1;
+    grid-gutter: 1 2;
+    grid-rows: 1fr 3;
+    padding: 0 1;
+    width: 60;
+    height: 15;
+    border: thick $background 80%;
+    background: $surface;
+}
+
+Summary #summary {
+    height: 1fr;
+    width: 1fr;
+    content-align: center middle;
+}
+
+Summary #dialog > Button {
+    width: 100%;
+}

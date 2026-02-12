@@ -1,0 +1,13 @@
+[project]
+name = "quackonomics"
+version = "0.1.0"
+authors = [{name = "Sebastiano Taddei"}]
+maintainers = [{name = "Sebastiano Taddei"}]
+dependencies = [
+  "duckdb",
+  "platformdirs",
+  "textual"
+]
+
+[project.scripts]
+quack = "quackonomics.tui.tui:main"

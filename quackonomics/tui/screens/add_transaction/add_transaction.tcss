@@ -1,0 +1,38 @@
+AddTransaction {
+    align: center middle;
+}
+
+AddTransaction #dialog {
+    grid-size: 4;
+    grid-gutter: 1 2;
+    padding: 0 1;
+    width: 80;
+    height: 26;
+    border: thick $background 80%;
+    background: $surface;
+}
+
+AddTransaction #dialog > Label {
+    content-align: left middle;
+    height: 1fr;
+    width: 1fr;
+    column-span: 1;
+}
+
+AddTransaction #dialog > Input,
+AddTransaction #dialog > Select,
+AddTransaction #dialog > DatePicker {
+    width: 100%;
+    column-span: 3;
+}
+
+AddTransaction #buttons {
+    column-span: 4;
+    grid-size: 2;
+    grid-gutter: 1 2;
+    margin-top: 1;
+}
+
+AddTransaction #buttons > Button {
+    width: 100%;
+}

@@ -1,0 +1,37 @@
+AddAccount {
+    align: center middle;
+}
+
+AddAccount #dialog {
+    grid-size: 4;
+    grid-gutter: 1 2;
+    padding: 0 1;
+    width: 80;
+    height: 15;
+    border: thick $background 80%;
+    background: $surface;
+}
+
+AddAccount #dialog > Label {
+    content-align: left middle;
+    height: 1fr;
+    width: 1fr;
+    column-span: 1;
+}
+
+AddAccount #dialog > Input,
+AddAccount #dialog > Select {
+    width: 100%;
+    column-span: 3;
+}
+
+AddAccount #buttons {
+    column-span: 4;
+    grid-size: 2;
+    grid-gutter: 1 2;
+    margin-top: 1;
+}
+
+AddAccount #buttons > Button {
+    width: 100%;
+}

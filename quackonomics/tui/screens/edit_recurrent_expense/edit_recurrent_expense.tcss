@@ -1,0 +1,37 @@
+EditRecurrentExpense {
+    align: center middle;
+}
+
+EditRecurrentExpense #dialog {
+    grid-size: 4;
+    grid-gutter: 1 2;
+    padding: 0 1;
+    width: 80;
+    height: 26;
+    border: thick $background 80%;
+    background: $surface;
+}
+
+EditRecurrentExpense #dialog > Label {
+    content-align: left middle;
+    height: 1fr;
+    width: 1fr;
+    column-span: 1;
+}
+
+EditRecurrentExpense #dialog > Input,
+EditRecurrentExpense #dialog > Select {
+    width: 100%;
+    column-span: 3;
+}
+
+EditRecurrentExpense #buttons {
+    column-span: 4;
+    grid-size: 3;
+    grid-gutter: 1 2;
+    margin-top: 1;
+}
+
+EditRecurrentExpense #buttons > Button {
+    width: 100%;
+}
